@@ -1,5 +1,5 @@
 # Arduino-UNO-Chess-Clock
-This repository contains the source code for a fully working Arduino UNO over-the-board (3+2) chess clock. You can find the wiring schematic along with gifs and images under README.
+This repository contains the source code for a fully working Arduino UNO over-the-board chess clock. You can find the wiring schematic along with gifs and images under README.
 
 <img width="450" height="333" alt="arduino-chess-clock-explaination" src="https://github.com/user-attachments/assets/8841b84f-b238-44b7-80ab-1140a13c9d0f" />
 <img width="450" height="333" alt="arduino-chess-clock-explaination" src="https://github.com/user-attachments/assets/31574aa4-5f2a-447e-81e9-941759294fee" />
